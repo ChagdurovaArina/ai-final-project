@@ -36,6 +36,6 @@ python main.py
 
 ## 테스트
 ```bash
-pytest -v
+python -m pytest -v
 ```
 테스트 7개. 무엇을 막는 테스트인지는 `test_project.py`의 함수 이름을 보세요.
